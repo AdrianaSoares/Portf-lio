@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+sqlalchemy
+psycopg2-binary
+scikit-learn
+jupyter
+notebook
+ipykernel
+chardet
+pathlib
+sklearn
